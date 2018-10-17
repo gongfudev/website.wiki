@@ -1,3 +1,5 @@
+Navigate to [Settings › Options](../settings) and within section _Features_ › _Issues_, click button _Setup templates_.
+
 ### Name
 
   User story
