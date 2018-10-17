@@ -37,3 +37,7 @@ As a ‹role›, I'd like to ‹feature short description› [ , in order to ‹
 * _Sizable_ (implementation fits in one iteration – if it needs many to complete, it is an EPIC);
 * _Testable_ (user must be able to check the conditions of satisfaction).
 ```
+
+## See also
+
+* [.github/ISSUE_TEMPLATE/user-story.md](../blob/master/.github/ISSUE_TEMPLATE/user-story.md)
